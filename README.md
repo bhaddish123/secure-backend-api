@@ -1,17 +1,22 @@
-# Secure Backend API
+# Nimbus Core – Self-Hosted Backend API
+
+*January 2026*
+
+A Spring Boot REST API with JWT authentication and a validated PostgreSQL schema. The backend and its PostgreSQL database run on an always-on, self-managed Linux server, reached securely over SSH through a Tailscale private network.
 
 A secure backend API built with Spring Boot that demonstrates:
 - User registration with hashed passwords
 - Authentication using JWT (JSON Web Tokens)
 - Protected API endpoints
-- PostgreSQL database integration (AWS RDS)
+- PostgreSQL database integration (self-managed Linux server)
 - Environment-based configuration (dev vs prod)
 
 ## Tech Stack
 - Java / Spring Boot
 - Spring Security
 - JWT
-- PostgreSQL (AWS RDS)
+- PostgreSQL (self-managed Linux server)
+- Linux, Tailscale, SSH
 - Maven
 
 ## Running Locally
@@ -60,7 +65,7 @@ JWT allows the API to remain stateless, scalable, and secure without storing ses
 
 ## Purpose
 This project demonstrates how a real-world backend handles authentication,
-security, and cloud database connectivity.
+security, and a self-hosted PostgreSQL database.
 
 ## Quick Demo
 
